@@ -81,17 +81,6 @@
 
 <br>
 
-## <img src="assets/emoji/monocle.png" width="32" align="center"> Что умею
-
-| Направление | Что делаю |
-|---|---|
-| Тест-дизайн | чек-листы, тест-кейсы, баг-репорты с шагами, скриншотами и видео |
-| Веб | DevTools, HTTP, кроссбраузерность, проверка вёрстки по Figma, Charles |
-| Мобильные | эмуляторы Android Studio и Xcode, TestFlight, трафик через Charles |
-| API | ручные проверки в Postman и Swagger |
-| Данные | SQL-запросы в PostgreSQL: SELECT, JOIN, GROUP BY |
-| Процессы | Scrum, Jira, Яндекс Трекер, TestIT, Qase.io, Git |
-
 ## <img src="assets/emoji/x-ray.png" width="32" align="center"> Инструменты
 
 #### Тестирование API и интеграций
